@@ -201,3 +201,30 @@ const observer = new IntersectionObserver(
     { threshold: 0.1 }
 );
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// /* TODO: أضف وسم Google Analytics (GA4) بالمعرف الحقيقي G-XXXXXXXXXX في <head> الصفحات */
+// GA4 Click Tracking for tel: and wa.me links (track_tel_wa_clicks)
+document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href^="tel:"], a[href*="wa.me"]');
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    const isTel = href.startsWith('tel:');
+    if (typeof gtag === 'function') {
+        gtag('event', isTel ? 'phone_click' : 'whatsapp_click', {
+            event_category: 'lead',
+            event_label: href
+        });
+    }
+});
+
+// Ensure fixed mobile WhatsApp & Call floating buttons exist on all pages
+document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector('a[aria-label="محادثة واتساب"], .float-btns')) {
+        const wrap = document.createElement('div');
+        wrap.className = 'float-btns';
+        wrap.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:50;display:flex;flex-direction:column;gap:10px;';
+        wrap.innerHTML = '<a href="https://wa.me/966592425757" target="_blank" aria-label="محادثة واتساب" style="width:50px;height:50px;border-radius:9999px;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fab fa-whatsapp"></i></a>' +
+                         '<a href="tel:0592425757" aria-label="اتصال هاتفي" style="width:50px;height:50px;border-radius:9999px;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fas fa-phone-alt"></i></a>';
+        document.body.appendChild(wrap);
+    }
+});

@@ -1,0 +1,21 @@
+# Phase 2: 301 Redirects for Consolidated Blog Articles (Apache .htaccess)
+# Add these rules right after RewriteEngine On (and HTTPS/www rules) in .htaccess
+
+RewriteRule ^blogs/apartment-cleaning-company-professional-services-riyadh/?$ /services/cleaning-apartments/ [R=301,L]
+RewriteRule ^blogs/cheapest-cleaning-houses-company-riyadh/?$ /blogs/best-house-cleaning-prices-in-riyadh/ [R=301,L]
+RewriteRule ^blogs/cheapest-house-cleaning-company-east-riyadh/?$ /blogs/best-house-cleaning-prices-in-riyadh/ [R=301,L]
+RewriteRule ^blogs/cleaning-sanitizing-company-for-homes-apartments-villas-riyadh/?$ /services/cleaning-houses/ [R=301,L]
+RewriteRule ^blogs/fastest-home-cleaning-sanitization-company-riyadh/?$ /services/cleaning-houses/ [R=301,L]
+RewriteRule ^blogs/house-and-apartment-cleaning-company-in-riyadh/?$ /services/cleaning-houses/ [R=301,L]
+RewriteRule ^blogs/house-cleaning-company-in-riyadh-with-free/?$ /services/cleaning-houses/ [R=301,L]
+RewriteRule ^blogs/professional-cleaning-company-riyadh/?$ / [R=301,L]
+RewriteRule ^blogs/best-villa-and-palace-cleaning-company-riyadh/?$ /services/cleaning-villas/ [R=301,L]
+RewriteRule ^blogs/professional-palaces-cleaning-riyadh/?$ /services/cleaning-palaces/ [R=301,L]
+RewriteRule ^blogs/villa-and-palace-cleaning-company-north-riyadh/?$ /blogs/cheapest-villa-and-palace-cleaning-company-riyadh/ [R=301,L]
+RewriteRule ^blogs/best-sofa-cleaning-company-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
+RewriteRule ^blogs/best-steam-cleaning-company-for-sofas-and-majlis-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
+RewriteRule ^blogs/upholstery-and-sofa-cleaning-riyadh/?$ /blogs/best-majlis-cleaning-prices-riyadh/ [R=301,L]
+RewriteRule ^blogs/upholstery-cleaning-company-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
+RewriteRule ^blogs/cleaning-water-tanks-riyadh/?$ /services/cleaning-water-tanks/ [R=301,L]
+RewriteRule ^blogs/water-tank-cleaning-and-sterilization-company-riyadh/?$ /blogs/riyadh-tank-cleaning-and-waterproofing-company/ [R=301,L]
+RewriteRule ^blogs/best-glass-facade-cleaning-company-riyadh/?$ /services/facade-cleaning/ [R=301,L]
