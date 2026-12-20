@@ -223,8 +223,8 @@ document.addEventListener('DOMContentLoaded', function () {
         const wrap = document.createElement('div');
         wrap.className = 'float-btns';
         wrap.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:50;display:flex;flex-direction:column;gap:10px;';
-        wrap.innerHTML = '<a href="https://wa.me/966592425757" target="_blank" aria-label="محادثة واتساب" style="width:50px;height:50px;border-radius:9999px;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fab fa-whatsapp"></i></a>' +
-                         '<a href="tel:0592425757" aria-label="اتصال هاتفي" style="width:50px;height:50px;border-radius:9999px;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fas fa-phone-alt"></i></a>';
+        wrap.innerHTML = '<a href="https://wa.me/966579235480" target="_blank" aria-label="محادثة واتساب" style="width:50px;height:50px;border-radius:9999px;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fab fa-whatsapp"></i></a>' +
+                         '<a href="tel:0579235480" aria-label="اتصال هاتفي" style="width:50px;height:50px;border-radius:9999px;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,0.2);text-decoration:none;"><i class="fas fa-phone-alt"></i></a>';
         document.body.appendChild(wrap);
     }
 });
