@@ -166,6 +166,11 @@ function handleSubmit() {
         alert('يرجى إدخال الاسم ورقم الهاتف على الأقل.');
         return;
     }
+    // الموقع ثابت بدون سيرفر: نرسل الطلب عبر واتساب حتى يصل فعلياً
+    const val = id => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
+    const text = `السلام عليكم، أود حجز خدمة تنظيف:\nالاسم: ${name}\nالهاتف: ${phone}\nالخدمة: ${val('fService') || 'غير محددة'}\nالتفاصيل: ${val('fMsg') || '-'}`;
+    const waUrl = 'https://wa.me/966579235480?text=' + encodeURIComponent(text);
+    if (!window.open(waUrl, '_blank')) window.location.href = waUrl;
     const alert_ = document.getElementById('successAlert');
     if (alert_) alert_.classList.remove('hidden');
     ['fName', 'fPhone', 'fService', 'fMsg'].forEach(id => {
@@ -219,7 +224,7 @@ document.addEventListener('click', function (e) {
 
 // Ensure fixed mobile WhatsApp & Call floating buttons exist on all pages
 document.addEventListener('DOMContentLoaded', function () {
-    if (!document.querySelector('a[aria-label="محادثة واتساب"], .float-btns')) {
+    if (!document.querySelector('.fixed a[href*="wa.me"], .float-btns')) {
         const wrap = document.createElement('div');
         wrap.className = 'float-btns';
         wrap.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:50;display:flex;flex-direction:column;gap:10px;';

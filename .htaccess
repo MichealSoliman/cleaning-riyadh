@@ -35,7 +35,7 @@ RewriteRule ^blogs/professional-cleaning-company-riyadh/?$ / [R=301,L]
 RewriteRule ^blogs/best-villa-and-palace-cleaning-company-riyadh/?$ /services/cleaning-villas/ [R=301,L]
 RewriteRule ^blogs/professional-palaces-cleaning-riyadh/?$ /services/cleaning-palaces/ [R=301,L]
 RewriteRule ^blogs/villa-and-palace-cleaning-company-north-riyadh/?$ /blogs/cheapest-villa-and-palace-cleaning-company-riyadh/ [R=301,L]
-RewriteRule ^blogs/best-sofa-cleaning-company-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
+RewriteRule ^blogs/best-sofa-cleaning-company-riyadh/?$ /services/sofa-cleaning/ [R=301,L]
 RewriteRule ^blogs/best-steam-cleaning-company-for-sofas-and-majlis-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
 RewriteRule ^blogs/upholstery-and-sofa-cleaning-riyadh/?$ /blogs/best-majlis-cleaning-prices-riyadh/ [R=301,L]
 RewriteRule ^blogs/upholstery-cleaning-company-riyadh/?$ /services/cleaning-upholsteries/ [R=301,L]
@@ -161,6 +161,12 @@ RewriteRule \.(jpg|jpeg|png|gif|webp|svg)$ - [F,L]
 # 9. حماية ملفات حساسة
 # =========================
 <FilesMatch "(\.env|\.git|\.gitignore|composer\.json|composer\.lock|package\.json|package-lock\.json|yarn\.lock|config\.php|wp-config\.php|\.htpasswd)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# منع الوصول لملفات الخطط والتقارير الداخلية
+<FilesMatch "(\.(md|csv|py)|redirects\.txt|input\.css|tailwind\.config\.js)$">
     Order allow,deny
     Deny from all
 </FilesMatch>

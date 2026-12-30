@@ -1958,3 +1958,69 @@ footer {
     color: #2563eb;
     border-color: #bfdbfe;
 }
+
+/* ===== Service pages: utilities used in the markup but missing from output.css ===== */
+.article-body table.w-full.text-right {
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.article-body table.w-full.text-right th,
+.article-body table.w-full.text-right td {
+    padding: 0.75rem;
+    text-align: right;
+    line-height: 1.7;
+}
+
+.article-body table.w-full.text-right tbody tr + tr td {
+    border-top: 1px solid var(--slate-200);
+}
+
+.article-body .overflow-x-auto {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+.article-body ol.list-decimal {
+    list-style: decimal;
+}
+
+.article-body ol.list-decimal li::marker {
+    color: var(--primary-600);
+    font-weight: 700;
+}
+
+.article-body p a:not([class]),
+.article-body li a:not([class]) {
+    color: var(--primary-600);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.article-body .grid > a.p-3 {
+    padding: 0.75rem;
+}
+
+.article-body .grid > a.p-3 i {
+    display: block;
+    text-align: center;
+}
+
+.sidebar-card > .sidebar-cta-btn,
+.sidebar-card > .sidebar-cta-wa {
+    margin-top: 12px;
+    margin-bottom: 0;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+}
+
+.sidebar-card > .sidebar-cta-btn {
+    background: var(--primary-600);
+}
+
+.sidebar-card > .sidebar-cta-wa {
+    background: #16803c;
+    border-color: #16803c;
+}
